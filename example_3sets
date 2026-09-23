@@ -1,0 +1,8 @@
+# Set 1: 2 sec, repeated 60 times
+2x60
+
+# Set 2: 2 sec then 5 sec, alternating, 30 times each
+2,5x30
+
+# Set 3: just a start signal (0s = plays the sound, no countdown)
+0-1
